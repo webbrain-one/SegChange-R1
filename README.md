@@ -1,3 +1,5 @@
+
+
 <!--# [SegChange-R1: LLM-Augmented Remote Sensing Change Detection](https://arxiv.org/abs/2506.17944) -->
 
 English | [简体中文](README_zh.md) | [English](README.md) | [CSDN Blog](https://blog.csdn.net/weixin_62828995?spm=1000.2115.3001.5343)
@@ -132,9 +134,9 @@ The structure of the dataset is as follows:
 ```text
 data/
   ├── A/                      # First phase training image
-  │── B/                      # Second phase training image
-  │── label/                  # Label (Change Mask)
-  │── list                    # List file
+  ├── B/                      # Second phase training image
+  ├── label/                  # Label (Change Mask)
+  ├── list                    # List file
   │   ├── train.txt           # A list of training sets
   │   ├── val.txt             # A list of validation sets
   │   └── test.txt            # A list of test sets
